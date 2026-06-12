@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map Finder</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- My CSS -->
+  <link rel="stylesheet" href="./public/style.css">
+
+  <!-- My JS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="./index.js" defer></script>
+</head>
+
+<body>
+  <div id="map">
+  </div>
+  <div class="control-panel">
+    <button id="find-route-btn" type="button">Find Path</button>
+
+    <div id="route-card" class="route-card hidden">
+      <div class="card-header">
+        <span class="icon">🗺️</span>
+        <h4>Route Details</h4>
+      </div>
+      <div class="card-body">
+        <p>Shortest Distance: <span id="route-distance">--</span></p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

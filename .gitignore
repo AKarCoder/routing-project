@@ -1,0 +1,19 @@
+# Python virtual env 
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+
+# Local cache datafiles
+cache/
+backend/cache/
+*.graphml
+
+# IDE settings
+.vscode

@@ -1,0 +1,105 @@
+/* Ensure the body takes up the full viewport screen */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Map takes full layout height */
+#map {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1; /* Sits behind the control UI elements */
+}
+
+/* Floating control layout panel container */
+.control-panel {
+  position: absolute;
+  top: 100px;
+  left: 75px;
+  z-index: 1000; /* Forces panel to layer cleanly on top of Leaflet tiles */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 260px;
+}
+
+/* Modern Minimalist Button Styling */
+#find-route-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition:
+    background-color 0.2s,
+    transform 0.1s;
+}
+
+#find-route-btn:hover {
+  background-color: #1d4ed8;
+}
+
+#find-route-btn:active {
+  transform: scale(0.98);
+}
+
+/* Polished Route Info Component Card */
+.route-card {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease-in-out;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 6px;
+}
+
+.card-header h4 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.card-body p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+#route-distance {
+  color: #2563eb; /* Matches button primary theme */
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* Visibility toggling utility state wrapper class */
+.route-card.hidden {
+  opacity: 0;
+  transform: translateY(-8px);
+  display: none;
+}
